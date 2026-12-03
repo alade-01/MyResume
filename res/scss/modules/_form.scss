@@ -1,99 +1,4 @@
-/*==================== CONTACT ME ====================*/
-/*
-.contact__container{
-  row-gap: 3rem;
-  & .contact__information{
-    display: flex;
-    margin-bottom: var(--mb-2);
-    & .contact__title{
-      font-size: var(--h3-font-size);
-      font-weight: var(--font-medium);
-    }
-    & .contact__subtitle{
-      font-size: var(--small-font-size);
-      color: var(--text-color-light);
-    }
-    & .contact__icon{
-      font-size: 2rem;
-      color: var(--first-color);
-      margin-right: var(--mb-0-75);
-    }
-  }
-
-  .contact__form{
-    & .contact__input{
-      border-radius: .5rem;
-      width: 100%;
-      background-color: var(--input-color);
-      color:var(--text-color);
-      font-family: var(--body-font);
-      font-size: var(--normal-font-size);
-      border: none;
-      outline: none;
-      padding: .25rem .5rem .5rem 0;
-
-
-      & .contact__content{
-        background-color: var(--input-color);
-        border-radius: .5rem;
-        padding: .75rem 1rem .25rem;
-        & .contact__label{
-          font-size: var(--smaller-font-size);
-          color: var(--title-color);
-
-
-        }
-/*
-        & .success input {
-          border-color: var(--succes-color);
-        }
-
-        & .error input {
-          border-color: var(--error-color);
-        }
-
-
-
-        & small{
-          color: var(--error-color);
-          position: absolute;
-          bottom: 0;
-          left: 0;
-          visibility: hidden;
-        }
-        & .error small{
-          visibility: visible;
-        }
-
-      }
-
-*/
-/*
-      & .contact__content.success input{
-        border-color: var(--succes-color);
-      }
-
-      & .contact__content.error input {
-        border-color: var(--error-color);
-      }
-      & .contact__content small{
-        color: var(--error-color);
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        visibility: hidden;
-      }
-
-      & .contact__content.error small{
-        visibility: visible;
-      }
-
-
-
-    }
-  }
-}
-*/
+@use "../bases/variables" as *;
 
 /*==================== CONTACT ME ====================*/
 .contact__container{
@@ -101,19 +6,19 @@
 }
 .contact__information{
   display: flex;
-  margin-bottom: var(--mb-2);
+  margin-bottom: $mb-2;
 }
 .contact__icon{
   font-size: 2rem;
   color: var(--first-color);
-  margin-right: var(--mb-0-75);
+  margin-right: $mb-0-75;
 }
 .contact__title{
-  font-size: var(--h3-font-size);
-  font-weight: var(--font-medium);
+  font-size: $h3-font-size;
+  font-weight: $font-medium;
 }
 .contact__subtitle{
-  font-size: var(--small-font-size);
+  font-size: $small-font-size;
   color: var(--text-color-light);
 }
 .contact__content{
@@ -122,16 +27,15 @@
   padding: .75rem 1rem .25rem;
 }
 .contact__label{
-  font-size: var(--smaller-font-size);
+  font-size: $smaller-font-size;
   color: var(--title-color);
 }
 .contact__input{
-  //border-radius: .5rem;
   width: 100%;
   background-color: var(--input-color);
   color:var(--text-color);
-  font-family: var(--body-font);
-  font-size: var(--normal-font-size);
+  font-family: $body-font;
+  font-size: $normal-font-size;
   border-bottom: 1px solid;
   border-right: none;
   border-top: none;
@@ -144,32 +48,31 @@
   width: 100%;
   background-color: var(--input-color);
   color:var(--text-color);
-  font-family: var(--body-font);
-  font-size: var(--normal-font-size);
+  font-family: $body-font;
+  font-size: $normal-font-size;
   border: none;
   outline: none;
   padding: .25rem .5rem .5rem 0;
 }
 
 .contact__content.success input {
-  border-color: var(--succes-color);
+  border-color: $succes-color;
 }
 
 .contact__content.error input {
-  border-color: var(--error-color);
+  border-color: $error-color;
 }
 
 .contact__content.success textarea {
-  border-color: var(--succes-color);
+  border-color: $succes-color;
 }
 
 .contact__content.error textarea {
-  border-color: var(--error-color);
+  border-color: $error-color;
 }
 
 .contact__content .small-text{
-  color: var(--error-color);
-  //position: absolute;
+  color: $error-color;
   bottom: 0;
   left: 0;
   visibility: hidden;

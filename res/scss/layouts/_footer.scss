@@ -1,17 +1,19 @@
+@use "../bases/variables" as *;
+
 /*==================== FOOTER ====================*/
 .footer{
   padding-top: 2rem;
   & .footer__bg{
-    background-color: var(--first-color-second);
+    background-color: $first-color-dark;
     padding: 2rem 0 3rem;
     & .footer__container{
       row-gap: 3rem;
       & .footer__title{
-        font-size: var(--h1-font-size);
-        margin-bottom: var(--mb-0-25);
+        font-size: $h1-font-size;
+        margin-bottom: $mb-0-25;
       }
       & .footer__subtitle{
-        font-size: var(--small-font-size);
+        font-size: $small-font-size;
       }
       & .footer__title,
       & .footer__subtitle{
@@ -20,7 +22,7 @@
       & .footer__socials{
         & .footer__social{
           font-size: 1.25rem;
-          margin-right: var(--mb-1-5);
+          margin-right: $mb-1-5;
           color: #ffffff;
           &:hover{
             color: var(--first-color-lighter);
@@ -29,10 +31,10 @@
       }
     }
     & .footer__copy{
-      font-size: var(--smaller-font-size);
+      font-size: $small-font-size;
       text-align: center;
       color: var(--text-color-light);
-      margin-top: var(--mb-3);
+      margin-top: $mb-3;
     }
   }
 }

@@ -1,14 +1,16 @@
+@use "../bases/variables" as *;
+
 /*==================== REUSABLE CSS CLASSES ====================*/
 .section{
   padding: 2rem 0 4rem;
 }
 .section__title{
-  font-size: var(--h1-font-size);
+  font-size: $h1-font-size;
 }
 .section__subtitle{
   display: block;
-  font-size: var(--small-font-size);
-  margin-bottom: var(--mb-3);
+  font-size: $small-font-size;
+  margin-bottom: $mb-3;
 }
 .section__title,
 .section__subtitle{
@@ -17,6 +19,7 @@
 
 /*=========== SUCCESS MESSAGE FOR THE SEND MAIL FOR A PROJECT===========*/
 .mail-data{
+  text-align: center;
   & .success-msg {
     color: #270;
     background-color: #DFF2BF;
@@ -27,8 +30,7 @@
   }
   & .success-msg,
   & .error-msg {
-    margin: 10px 0;
     padding: 10px;
-    border-radius: 3px 3px 3px 3px;
+    border-radius: 3px;
   }
 }
