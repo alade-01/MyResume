@@ -1,3 +1,4 @@
+import { initI18n } from './i18n.ts';
 import './swiper';
 import './accordionSkills';
 import './sectionContents';
@@ -19,3 +20,5 @@ if (resumeLink) resumeLink.href = resumePdf;
 import headerImage from "../img/alade-williame-header.png?url";
 const portrait = document.querySelector("image");
 if (portrait) portrait.setAttributeNS("http://www.w3.org/1999/xlink", "xlink:href", headerImage);
+
+initI18n();

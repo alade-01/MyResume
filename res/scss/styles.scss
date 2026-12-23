@@ -15,3 +15,6 @@
 @use "modules/queries/queries-for-small-devices";
 @use "modules/queries/queries-for-medium-devices";
 @use "modules/queries/queries-for-large-devices";
+
+// Bilingual portfolio overrides. Keep the original theme tokens and layout.
+@use "modules/i18n";
